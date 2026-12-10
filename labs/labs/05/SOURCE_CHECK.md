@@ -34,3 +34,13 @@ Es gibt keinen direkten CSV- oder Excel-Download für die benötigten Konzertdat
 Wikipedia bietet jedoch eine MediaWiki-API, über die Seiteninhalte als HTML oder Wikitext abgerufen werden können. Eine spezielle API, die die Konzertdaten bereits als strukturierte Datensätze bereitstellt, ist nicht vorhanden.
 
 Daher können die Tourdaten über die MediaWiki-API oder direkt aus den HTML-Tabellen der Wikipedia-Seiten extrahiert werden. Für unser Projekt bietet sich die Extraktion der HTML-Tabellen mit Python und `pandas.read_html()` an.
+
+## 3. robots.txt
+
+**Quelle:** https://en.wikipedia.org/robots.txt
+
+Die robots.txt wurde am 10.12.2026 geprüft.
+
+Unter `User-agent: *` sind unter anderem die Pfade `/w/` und `/api/` gesperrt. Die normalen Wikipedia-Artikelseiten unter `/wiki/` sind nicht generell gesperrt. Unsere neun benötigten Tour-Seiten sind daher laut robots.txt zugänglich.
+
+Ein allgemeiner `Crawl-delay` für `User-agent: *` ist nicht angegeben. Trotzdem werden wir die Zugriffe mit angemessenen Pausen durchführen.
